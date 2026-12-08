@@ -136,7 +136,7 @@ hemosensor/
 │   ├── PCB/
 │   └── enclosure/
 └── docs/
-    └── images/
+    └── img/
         ├── Working.jpg
         ├── FullBody.jpg
         ├── PCBFront.png
@@ -377,17 +377,17 @@ pH ↔ TDS ↔ Temperature ↔ sensor response
 
 ### Собранный стенд
 
-![HemoSensor — собранное устройство](docs/images/FullBody.jpg)
+![HemoSensor — собранное устройство](docs/img/FullBody.jpg)
 
 ### Рабочий эксперимент
 
-![HemoSensor — измерение pH и TDS](docs/images/Working.jpg)
+![HemoSensor — измерение pH и TDS](docs/img/Working.jpg)
 
 ### Печатная плата
 
 <p align="center">
-  <img src="docs/images/PCBFront.png" width="45%" alt="HemoSensor PCB front">
-  <img src="docs/images/PCBBack.png" width="45%" alt="HemoSensor PCB back">
+  <img src="docs/img/PCBFront.png" width="45%" alt="HemoSensor PCB front">
+  <img src="docs/img/PCBBack.png" width="45%" alt="HemoSensor PCB back">
 </p>
 
 ## PCB
